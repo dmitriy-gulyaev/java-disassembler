@@ -1,5 +1,5 @@
 /**
-@preserve Copyright 2017-2025 Dmitriy Gulyaev.
+@preserve Copyright 2017-2026 Dmitriy Gulyaev.
  */
 function main(dataView, isEmbedded, container) {
 
@@ -660,6 +660,8 @@ function main(dataView, isEmbedded, container) {
                 return attribute_info;
             case ATTRIBUTES_MPRS:
                 read_ATTRIBUTES_MPRS(attribute_info);
+                return attribute_info;
+            case ATTRIBUTES_DEPR:
                 return attribute_info;
             }
 
@@ -1449,6 +1451,9 @@ function main(dataView, isEmbedded, container) {
                         break;
                     case ATTRIBUTES_CODE:
                         continue;
+                    case ATTRIBUTES_DEPR:
+                        attributeValue = "";
+                        break;
                     case ATTRIBUTES_EXCP:
                         attributeValue = array2String(attribute.exception_index_table, (elmnt) => getClassName0(elmnt));
                         break;
@@ -1867,9 +1872,16 @@ function main(dataView, isEmbedded, container) {
                 showField(field_info, tbody);
                 if (f == 0) {
                     fol = documentCreateElement('ol');
-                    var tempBElement = documentCreateElement('b');
-                    tempBElement.innerHTML = "Fields:";
                     if (!isEmbedded) {
+                        var mainLink = documentCreateElement('a');
+                        mainLink.href = "index.html";
+                        mainLink.textContent = "Online Java Disassembler";
+                        outline.appendChild(mainLink);
+                        outline.appendChild(documentCreateElement('br'));
+                        outline.appendChild(documentCreateElement('br'));
+
+                        var tempBElement = documentCreateElement('b');
+                        tempBElement.innerHTML = "Fields:";
                         outline.appendChild(tempBElement);
                         outline.appendChild(fol);
                     }
@@ -1887,9 +1899,9 @@ function main(dataView, isEmbedded, container) {
                 showMethod(method_info, tbody, m);
                 if (m == 0) {
                     mol = documentCreateElement('ol');
-                    var tempBElement = documentCreateElement('b');
-                    tempBElement.innerHTML = "Methods:";
                     if (!isEmbedded) {
+                        var tempBElement = documentCreateElement('b');
+                        tempBElement.innerHTML = "Methods:";
                         outline.appendChild(tempBElement);
                         outline.appendChild(mol);
                     }

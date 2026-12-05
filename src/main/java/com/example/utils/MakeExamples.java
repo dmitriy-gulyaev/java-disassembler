@@ -19,7 +19,7 @@ public class MakeExamples {
             examplesIndex.println("<!DOCTYPE html>");
             examplesIndex.println("<html>");
             examplesIndex.println("<head>");
-            examplesIndex.println("<title>Examples</title>");
+            examplesIndex.println("<title>Examples of disassembled java classes</title>");
             examplesIndex.println("<link type=\"text/css\" rel=\"stylesheet\" href=\"../iceberg.css\"/>");
             examplesIndex.println("<style>ol {margin-left:20px} li {margin: 3px}</style>");
             examplesIndex.println("</head>");
@@ -70,19 +70,19 @@ public class MakeExamples {
             out.println("<!DOCTYPE html>");
             out.println("<html>");
             out.println("<head>");
-            out.println("<title>" + title + "</title>");
+            out.println("<title>" + title + " - Example of disassembled code</title>");
             out.println("<link type=\"text/css\" rel=\"stylesheet\" href=\"../iceberg.css\"/>");
             out.println("<meta http-equiv=\"content-type\" content=\"text/html; charset=UTF-8\">");
             out.println("</head>");
 
             out.println("<body>");
-            out.println("<h4>" + title + "</h4><hr/>");
+            out.println("<h2>" + title + "</h2><hr/>");
 
             out.println(sourceFile.lines);
 
-            out.println("<h3>Bytecode</h3>");
+            out.println("<br/><h4>Bytecode:</h4>");
 
-            printBinClass(out, binClassPath);
+            printBinClass(out, binClassPath, false);
             var className = binClassPath.getFileName().toString().replace(".class", "");
             var clazz = MakeIndex.class.getClassLoader().loadClass(className);
 
@@ -90,7 +90,7 @@ public class MakeExamples {
             processNested(clazz.getNestMembers(), binClassPath, "nested", out);
 
             if (sourceFile.comment.length() > 0) {
-                out.println("<h3>Comment</h3>");
+                out.println("<h4>Comment</h4>");
                 out.println(sourceFile.comment.toString());
                 out.println("<br/>");
             }
@@ -119,14 +119,16 @@ public class MakeExamples {
                 }
                 var nested = binClassPath.getParent().resolve(nestedClass.getName() + ".class");
                 System.out.println("  " + type + ": " + nested);
-                printBinClass(printWriter, nested);
+                printBinClass(printWriter, nested, true);
             }
         }
     }
 
-    private static void printBinClass(PrintWriter out, Path clazzPath) throws IOException {
+    private static void printBinClass(PrintWriter out, Path clazzPath, boolean isNested) throws IOException {
         var container = clazzPath.getFileName().toString().replace('.', '_').toLowerCase();
-        out.println("<br/>");
+        if (isNested) {
+            out.println("<br/>");
+        }
         out.println("<div id=\"" + container + "\" style=\"border:1px solid #000000\"></div>");
         out.println("<script src=\"../iceberg.min.js\"></script>");
         out.println("<script>");
@@ -146,7 +148,7 @@ public class MakeExamples {
         final var lines = new StringBuilder();
         final var comment = new StringBuilder();
 
-        lines.append("<h3>Source code</h3>\r\n");
+        lines.append("<h4>Source code:</h4>\r\n");
         lines.append("<table width=100% class=\"ct\">\r\n");
         int lineCounter = 0;
         try (var br = new BufferedReader(new FileReader(srcFile))) {

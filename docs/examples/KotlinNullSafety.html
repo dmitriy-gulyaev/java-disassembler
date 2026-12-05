@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Kotlin null safety - Example of disassembled code</title>
+<link type="text/css" rel="stylesheet" href="../iceberg.css"/>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+</head>
+<body>
+<h2>Kotlin null safety</h2><hr/>
+<h4>Source code:</h4>
+<table width=100% class="ct">
+<tr><td class="ln">1</td><td class="cl">fun nullable(param: String?): Int {</td></tr>
+<tr><td class="ln">2</td><td class="cl">    <b class="keyword">return</b> param?.length ?: 100</td></tr>
+<tr><td class="ln">3</td><td class="cl">}</td></tr>
+<tr><td class="ln">4</td><td class="cl"></td></tr>
+<tr><td class="ln">5</td><td class="cl">fun nonNullable(param: String): Int {</td></tr>
+<tr><td class="ln">6</td><td class="cl">    <b class="keyword">return</b> param.length</td></tr>
+<tr><td class="ln">7</td><td class="cl">}</td></tr>
+</table>
+<br/><h4>Bytecode:</h4>
+<div id="kotlinnullsafetykt_class" style="border:1px solid #000000"></div>
+<script src="../iceberg.min.js"></script>
+<script>
+main("yv66vgAAADQALwEAEktvdGxpbk51bGxTYWZldHlLdAcAAQEAEGphdmEvbGFuZy9PYmplY3QHAAMBAAhudWxsYWJsZQEAFShMamF2YS9sYW5nL1N0cmluZzspSQEAJExvcmcvamV0YnJhaW5zL2Fubm90YXRpb25zL051bGxhYmxlOwEAEGphdmEvbGFuZy9TdHJpbmcHAAgBAAZsZW5ndGgBAAMoKUkMAAoACwoACQAMAQAFcGFyYW0BABJMamF2YS9sYW5nL1N0cmluZzsBAAtub25OdWxsYWJsZQEAI0xvcmcvamV0YnJhaW5zL2Fubm90YXRpb25zL05vdE51bGw7CAAOAQAea290bGluL2p2bS9pbnRlcm5hbC9JbnRyaW5zaWNzBwATAQAVY2hlY2tOb3ROdWxsUGFyYW1ldGVyAQAnKExqYXZhL2xhbmcvT2JqZWN0O0xqYXZhL2xhbmcvU3RyaW5nOylWDAAVABYKABQAFwEAEUxrb3RsaW4vTWV0YWRhdGE7AQACbXYDAAAAAQMAAAAJAwAAAAABAAFrAwAAAAIBAAJ4aQMAAAAwAQACZDEBADzAgBAKwIAKAhAICsCACgIQDgoCCAIaDhDAgBoCMAEyBhACGgIwAxoQEAQaAjABMggQAhoEGAEwA8KoBgUBAAJkMgEAAAEAEWphdmEtZGlzYXNzZW1ibGVyAQATS290bGluTnVsbFNhZmV0eS5rdAEABENvZGUBAA1TdGFja01hcFRhYmxlAQAPTGluZU51bWJlclRhYmxlAQASTG9jYWxWYXJpYWJsZVRhYmxlAQAkUnVudGltZUludmlzaWJsZVBhcmFtZXRlckFubm90YXRpb25zAQAKU291cmNlRmlsZQEAGVJ1bnRpbWVWaXNpYmxlQW5ub3RhdGlvbnMAMQACAAQAAAAAAAIAGQAFAAYAAgAoAAAARwACAAEAAAAPKlnGAAm2AA2nAAZXEGSsAAAAAwApAAAACAACSwcACUIBACoAAAAGAAEAAAACACsAAAAMAAEAAAAPAA4ADwAAACwAAAAHAQABAAcAAAAZABAABgACACgAAAA1AAIAAQAAAAsqEhK4ABgqtgANrAAAAAIAKgAAAAYAAQAGAAYAKwAAAAwAAQAAAAsADgAPAAAALAAAAAcBAAEAEQAAAAIALQAAAAIAJwAuAAAAPQABABkABQAaWwADSQAbSQAcSQAdAB5JAB8AIEkAIQAiWwABcwAjACRbAAZzABBzACVzAA5zACVzAAVzACY=", true,"kotlinnullsafetykt_class");
+</script>
+<br/>
+<div class='otherexm'><a href="..\examples\index.html">Other examples</a></div>
+<div class='mainpage'><a href="..\index.html">Main page</a></div>
+</body></html>

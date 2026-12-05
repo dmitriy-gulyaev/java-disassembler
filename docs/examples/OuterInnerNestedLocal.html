@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Outer inner nested local</title>
+<title>Outer inner nested local - Example of disassembled code</title>
 <link type="text/css" rel="stylesheet" href="../iceberg.css"/>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 </head>
 <body>
-<h4>Outer inner nested local</h4><hr/>
-<h3>Source code</h3>
+<h2>Outer inner nested local</h2><hr/>
+<h4>Source code:</h4>
 <table width=100% class="ct">
 <tr><td class="ln">1</td><td class="cl"><b class="keyword">class</b> OuterInnerNestedLocal {</td></tr>
 <tr><td class="ln">2</td><td class="cl"></td></tr>
@@ -49,8 +49,7 @@
 <tr><td class="ln">38</td><td class="cl">}</td></tr>
 <tr><td class="ln">39</td><td class="cl"></td></tr>
 </table>
-<h3>Bytecode</h3>
-<br/>
+<br/><h4>Bytecode:</h4>
 <div id="outerinnernestedlocal_class" style="border:1px solid #000000"></div>
 <script src="../iceberg.min.js"></script>
 <script>
@@ -80,7 +79,7 @@ main("yv66vgAAAEEALAkAAgADBwAEDAAFAAYBACxPdXRlcklubmVyTmVzdGVkTG9jYWwkMUxvY2FsV2
 <script>
 main("yv66vgAAAEEAHQoAAgADBwAEDAAFAAYBABBqYXZhL2xhbmcvT2JqZWN0AQAGPGluaXQ+AQADKClWBwAIAQAcT3V0ZXJJbm5lck5lc3RlZExvY2FsJDFMb2NhbAEAGihMT3V0ZXJJbm5lck5lc3RlZExvY2FsOylWAQAEQ29kZQEAD0xpbmVOdW1iZXJUYWJsZQEAEkxvY2FsVmFyaWFibGVUYWJsZQEABHRoaXMBAB5MT3V0ZXJJbm5lck5lc3RlZExvY2FsJDFMb2NhbDsBAAZ0aGlzJDABABdMT3V0ZXJJbm5lck5lc3RlZExvY2FsOwEAEE1ldGhvZFBhcmFtZXRlcnMBAAttZXRob2RMb2NhbAEAClNvdXJjZUZpbGUBABpPdXRlcklubmVyTmVzdGVkTG9jYWwuamF2YQEAD0VuY2xvc2luZ01ldGhvZAcAFwEAFU91dGVySW5uZXJOZXN0ZWRMb2NhbAwAGQAGAQALbWV0aG9kT3V0ZXIBAAhOZXN0SG9zdAEADElubmVyQ2xhc3NlcwEABUxvY2FsACAABwACAAAAAAACAAAABQAJAAIACgAAADkAAQACAAAABSq3AAGxAAAAAgALAAAABgABAAAAFAAMAAAAFgACAAAABQANAA4AAAAAAAUADwAQAAEAEQAAAAUBAACAEAAAABIABgABAAoAAAArAAAAAQAAAAGxAAAAAgALAAAABgABAAAAFgAMAAAADAABAAAAAQANAA4AAAAEABMAAAACABQAFQAAAAQAFgAYABoAAAACABYAGwAAAAoAAQAHAAAAHAAA", true,"outerinnernestedlocal$1local_class");
 </script>
-<h3>Comment</h3>
+<h4>Comment</h4>
  <b>Inner</b> and <b>local</b> classes are similar to each other, with the exception of <tt  class='keyword'>EnclosingMethod</tt> attribute in local class. Both classes have single  constructor with one parameter - reference to outer class. Reference is saved as   synthetic instance variable <tt class='keyword'>this$0</tt> and may be used further for access to  outer class. Reference to <b>outer</b> class is passed as constructor parameter and saved even if  inner/local don't use it (according to source code). 
 <br/>
 <br/>

@@ -1,20 +1,19 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Sealed class</title>
+<title>Sealed class - Example of disassembled code</title>
 <link type="text/css" rel="stylesheet" href="../iceberg.css"/>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 </head>
 <body>
-<h4>Sealed class</h4><hr/>
-<h3>Source code</h3>
+<h2>Sealed class</h2><hr/>
+<h4>Source code:</h4>
 <table width=100% class="ct">
 <tr><td class="ln">1</td><td class="cl"><b class="keyword">sealed</b> <b class="keyword">class</b> SealedClass <b class="keyword">permits</b> _S1, _S2 {}</td></tr>
 <tr><td class="ln">2</td><td class="cl"><b class="keyword">final</b> <b class="keyword">class</b> _S1 <b class="keyword">extends</b> SealedClass {}</td></tr>
 <tr><td class="ln">3</td><td class="cl"><b class="keyword">final</b> <b class="keyword">class</b> _S2 <b class="keyword">extends</b> SealedClass {}</td></tr>
 </table>
-<h3>Bytecode</h3>
-<br/>
+<br/><h4>Bytecode:</h4>
 <div id="sealedclass_class" style="border:1px solid #000000"></div>
 <script src="../iceberg.min.js"></script>
 <script>

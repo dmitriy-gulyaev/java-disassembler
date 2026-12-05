@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Kotlin parameters with default values - Example of disassembled code</title>
+<link type="text/css" rel="stylesheet" href="../iceberg.css"/>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+</head>
+<body>
+<h2>Kotlin parameters with default values</h2><hr/>
+<h4>Source code:</h4>
+<table width=100% class="ct">
+<tr><td class="ln">1</td><td class="cl">fun function(</td></tr>
+<tr><td class="ln">2</td><td class="cl">    param1: Int,</td></tr>
+<tr><td class="ln">3</td><td class="cl">    param2: Int = 200,</td></tr>
+<tr><td class="ln">4</td><td class="cl">    param3: Int = 300</td></tr>
+<tr><td class="ln">5</td><td class="cl">): Int {</td></tr>
+<tr><td class="ln">6</td><td class="cl">    <b class="keyword">return</b> param1 + param2 + param3</td></tr>
+<tr><td class="ln">7</td><td class="cl">}</td></tr>
+<tr><td class="ln">8</td><td class="cl"></td></tr>
+<tr><td class="ln">9</td><td class="cl">fun using1And2Parameters() {</td></tr>
+<tr><td class="ln">10</td><td class="cl">    function(1000, 2000)</td></tr>
+<tr><td class="ln">11</td><td class="cl">}</td></tr>
+<tr><td class="ln">12</td><td class="cl"></td></tr>
+<tr><td class="ln">13</td><td class="cl">fun using1And3Parameters() {</td></tr>
+<tr><td class="ln">14</td><td class="cl">    function(1000, param3 = 3000)</td></tr>
+<tr><td class="ln">15</td><td class="cl">}</td></tr>
+</table>
+<br/><h4>Bytecode:</h4>
+<div id="kotlinparameterswithdefaultvalueskt_class" style="border:1px solid #000000"></div>
+<script src="../iceberg.min.js"></script>
+<script>
+main("yv66vgAAADQAKQEAI0tvdGxpblBhcmFtZXRlcnNXaXRoRGVmYXVsdFZhbHVlc0t0BwABAQAQamF2YS9sYW5nL09iamVjdAcAAwEACGZ1bmN0aW9uAQAGKElJSSlJAQAGcGFyYW0xAQABSQEABnBhcmFtMgEABnBhcmFtMwEAEGZ1bmN0aW9uJGRlZmF1bHQBABkoSUlJSUxqYXZhL2xhbmcvT2JqZWN0OylJDAAFAAYKAAIADQEAFHVzaW5nMUFuZDJQYXJhbWV0ZXJzAQADKClWDAALAAwKAAIAEQEAFHVzaW5nMUFuZDNQYXJhbWV0ZXJzAQARTGtvdGxpbi9NZXRhZGF0YTsBAAJtdgMAAAABAwAAAAkDAAAAAAEAAWsDAAAAAgEAAnhpAwAAADABAAJkMQEAT8CAEgrAgAoCEAgKAggECgIQAgoCCAIaIhDAgBoCMAEyBhACGgIwATIICAIQAxoCMAEyCAgCEAQaAjABGgYQBRoCMAYaBhAHGgIwBsKoBggBAAJkMgEAAAEAEWphdmEtZGlzYXNzZW1ibGVyAQAkS290bGluUGFyYW1ldGVyc1dpdGhEZWZhdWx0VmFsdWVzLmt0AQAEQ29kZQEAD0xpbmVOdW1iZXJUYWJsZQEAEkxvY2FsVmFyaWFibGVUYWJsZQEADVN0YWNrTWFwVGFibGUBAApTb3VyY2VGaWxlAQAZUnVudGltZVZpc2libGVBbm5vdGF0aW9ucwAxAAIABAAAAAAABAAZAAUABgABACMAAABEAAIAAwAAAAYaG2AcYKwAAAACACQAAAAGAAEAAAAGACUAAAAgAAMAAAAGAAcACAAAAAAABgAJAAgAAQAAAAYACgAIAAIQCQALAAwAAQAjAAAATQADAAUAAAAbHQV+mQAHEQDIPB0HfpkABxEBLD0aGxy4AA6sAAAAAgAmAAAABAACCgkAJAAAABYABQAAAAEABgADAAoAAQAQAAQAFAABABkADwAQAAEAIwAAACoABQAAAAAADhED6BEH0AMHAbgAElexAAAAAQAkAAAACgACAAAACgANAAsAGQATABAAAQAjAAAAKgAFAAAAAAAOEQPoAxELuAUBuAASV7EAAAABACQAAAAKAAIAAAAOAA0ADwACACcAAAACACIAKAAAAEYAAQAUAAUAFVsAA0kAFkkAF0kAGAAZSQAaABtJABwAHVsAAXMAHgAfWwAJcwAFcwAgcwAHcwAJcwAKcwAPcwAgcwATcwAh", true,"kotlinparameterswithdefaultvalueskt_class");
+</script>
+<br/>
+<div class='otherexm'><a href="..\examples\index.html">Other examples</a></div>
+<div class='mainpage'><a href="..\index.html">Main page</a></div>
+</body></html>

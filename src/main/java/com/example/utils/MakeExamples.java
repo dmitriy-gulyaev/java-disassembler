@@ -23,7 +23,7 @@ public class MakeExamples {
             examplesIndex.println("<link type=\"text/css\" rel=\"stylesheet\" href=\"../iceberg.css\"/>");
             examplesIndex.println("<style>ol {margin-left:20px} li {margin: 3px}</style>");
             examplesIndex.println("</head>");
-            examplesIndex.println("<body><h2>Examples</h2><ol>");
+            examplesIndex.println("<body><h2>Examples of disassembled classes</h2><ol>");
             Files.list(Paths.get(binDir)).sorted().forEach(path -> onEach(path, examplesIndex));
             examplesIndex.println("\n</ol>");
             examplesIndex.println("<div class='mainpage'><a href=\"..\\index.html\">Main page</a></div>");
@@ -163,7 +163,7 @@ public class MakeExamples {
 
                 line = line.replace("<", "&lt;").replace("<", "&gt;");
                 line = line.replaceAll(
-                        "(record|sealed|permits|abstract|assert|boolean|break|byte|case|catch|char|class|const|continue|default|do|double|else|enum|extends|final|finally|float|for|goto|if|implements|import|instanceof|int|interface|long|native|new|package|private|protected|public|return|short|static|strictfp|super|switch|synchronized|this|throw|throws|transient|try|void|volatile|while) ",
+                        "(record|sealed|permits|abstract|assert|boolean|break|byte|case|catch|char|class|const|continue|default|do|double|else|enum|extends|final|finally|float|for|goto|if|implements|import|instanceof|int|interface|long|native|new|package|private|protected|public|return|short|static|strictfp|super|switch|synchronized|this|throw|throws|transient|try|void|volatile|while|fun) ",
                         "<b class=\"keyword\">$1</b> ");
 
                 lines.append(String.format("<tr><td class=\"ln\">%s</td><td class=\"cl\">%s</td></tr>\r\n", lineCounter,

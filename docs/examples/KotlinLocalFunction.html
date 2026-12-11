@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Kotlin local function - Example of disassembled code</title>
+<link type="text/css" rel="stylesheet" href="../iceberg.css"/>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+</head>
+<body>
+<h2>Kotlin local function</h2><hr/>
+<h4>Source code:</h4>
+<table width=100% class="ct">
+<tr><td class="ln">1</td><td class="cl"><b class="keyword">fun</b> function(param: Int): Int {</td></tr>
+<tr><td class="ln">2</td><td class="cl"></td></tr>
+<tr><td class="ln">3</td><td class="cl">    <b class="keyword">fun</b> local(param: Int): Int {</td></tr>
+<tr><td class="ln">4</td><td class="cl">        <b class="keyword">return</b> param + param</td></tr>
+<tr><td class="ln">5</td><td class="cl">    }</td></tr>
+<tr><td class="ln">6</td><td class="cl"></td></tr>
+<tr><td class="ln">7</td><td class="cl">    <b class="keyword">return</b> local(1) + local(2)</td></tr>
+<tr><td class="ln">8</td><td class="cl">}</td></tr>
+</table>
+<br/><h4>Bytecode:</h4>
+<div id="kotlinlocalfunctionkt_class" style="border:1px solid #000000"></div>
+<script src="../iceberg.min.js"></script>
+<script>
+main("yv66vgAAADQAIAEAFUtvdGxpbkxvY2FsRnVuY3Rpb25LdAcAAQEAEGphdmEvbGFuZy9PYmplY3QHAAMBAAhmdW5jdGlvbgEABChJKUkBAA5mdW5jdGlvbiRsb2NhbAwABwAGCgACAAgBAAVwYXJhbQEAAUkBABFMa290bGluL01ldGFkYXRhOwEAAm12AwAAAAEDAAAACQMAAAAAAQABawMAAAACAQACeGkDAAAAMAEAAmQxAQAjwIAKCsCACgIQCAoCCAIaDhDAgBoCMAEyBhACGgIwAcKoBgMBAAJkMgEAAAEAEWphdmEtZGlzYXNzZW1ibGVyAQAWS290bGluTG9jYWxGdW5jdGlvbi5rdAEABENvZGUBAA9MaW5lTnVtYmVyVGFibGUBABJMb2NhbFZhcmlhYmxlVGFibGUBAApTb3VyY2VGaWxlAQAZUnVudGltZVZpc2libGVBbm5vdGF0aW9ucwAxAAIABAAAAAAAAgAZAAUABgABABsAAAA0AAIAAQAAAAoEuAAJBbgACWCsAAAAAgAcAAAABgABAAAABwAdAAAADAABAAAACgAKAAsAAAAaAAcABgABABsAAAAuAAIAAQAAAAQaGmCsAAAAAgAcAAAABgABAAAABAAdAAAADAABAAAABAAKAAsAAAACAB4AAAACABoAHwAAADcAAQAMAAUADVsAA0kADkkAD0kAEAARSQASABNJABQAFVsAAXMAFgAXWwAEcwAFcwAYcwAKcwAZ", true,"kotlinlocalfunctionkt_class");
+</script>
+<br/>
+<div class='otherexm'><a href="..\examples\index.html">Other examples</a></div>
+<div class='mainpage'><a href="..\index.html">Main page</a></div>
+</body></html>
